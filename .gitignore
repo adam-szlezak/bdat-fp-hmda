@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Full HMDA files are too big for git. Keep the folder, ignore the contents.
+data/raw/*
+!data/raw/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Notebooks and OS noise
+.ipynb_checkpoints/
+.DS_Store
