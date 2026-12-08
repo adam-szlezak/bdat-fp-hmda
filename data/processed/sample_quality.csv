@@ -1,0 +1,101 @@
+,type,raw_missing_pct,unique,unavailable_pct
+activity_year,Categorical / identifier,0.0,1,0.0
+lei,Categorical / identifier,0.0,987,0.0
+derived_msa_md,Categorical / identifier,0.0,412,0.0
+state_code,Categorical / identifier,0.0,51,0.0
+county_code,Categorical / identifier,0.0,2638,1.1140937514546838
+census_tract,Categorical / identifier,0.0,38269,1.5190776917467066
+conforming_loan_limit,Categorical / identifier,0.0,4,0.4127422533244371
+derived_loan_product_type,Categorical / identifier,0.0,7,0.0
+derived_dwelling_category,Categorical / identifier,0.0,4,0.0
+derived_ethnicity,Categorical / identifier,0.0,5,0.0
+derived_race,Categorical / identifier,0.0,9,0.0
+derived_sex,Categorical / identifier,0.0,4,0.0
+action_taken,Categorical / identifier,0.0,8,0.0
+purchaser_type,Categorical / identifier,0.0,11,0.0
+preapproval,Categorical / identifier,0.0,2,0.0
+loan_type,Categorical / identifier,0.0,4,0.0
+loan_purpose,Categorical / identifier,0.0,6,0.0
+lien_status,Categorical / identifier,0.0,2,0.0
+reverse_mortgage,Categorical / identifier,0.0,3,0.0
+open_end_line_of_credit,Categorical / identifier,0.0,3,0.0
+business_or_commercial_purpose,Categorical / identifier,0.0,3,0.0
+loan_amount,Quantitative,0.0,382,0.0
+loan_to_value_ratio,Quantitative,0.0,16000,37.30817571027355
+interest_rate,Quantitative,0.0,1283,35.32049591136903
+rate_spread,Quantitative,0.0,6654,51.78984281657796
+hoepa_status,Categorical / identifier,0.0,3,0.0
+total_loan_costs,Quantitative,0.0,26562,54.111130075876304
+total_points_and_fees,Quantitative,0.0,248,99.26761524974009
+origination_charges,Quantitative,0.0,15512,53.64873461914441
+discount_points,Quantitative,22.277220041274227,13161,76.8166089965398
+lender_credits,Quantitative,30.639129827610283,6324,84.9023228389219
+loan_term,Quantitative,0.0,238,3.430726022933573
+prepayment_penalty_term,Categorical / identifier,0.0,8,97.02546278337239
+intro_rate_period,Quantitative,0.0,45,81.10074945303893
+negative_amortization,Categorical / identifier,0.0,3,0.0
+interest_only_payment,Categorical / identifier,0.0,3,0.0
+balloon_payment,Categorical / identifier,0.0,3,0.0
+other_nonamortizing_features,Categorical / identifier,0.0,3,0.0
+property_value,Quantitative,0.0,508,22.990984840256335
+construction_method,Categorical / identifier,0.0,2,0.0
+occupancy_type,Categorical / identifier,0.0,3,0.0
+manufactured_home_secured_property_type,Categorical / identifier,0.0,4,0.0
+manufactured_home_land_property_interest,Categorical / identifier,0.0,6,0.0
+total_units,Categorical / identifier,0.0,9,0.0
+multifamily_affordable_units,Quantitative,0.0,8,99.74863065774979
+income,Quantitative,0.0,1284,16.002296460657593
+debt_to_income_ratio,Categorical / identifier,0.0,21,38.01107887101029
+applicant_credit_score_type,Categorical / identifier,0.0,15,0.0
+co_applicant_credit_score_type,Categorical / identifier,0.0,16,0.0
+applicant_ethnicity_1,Categorical / identifier,0.026378264310208392,8,0.026378264310208392
+applicant_ethnicity_2,Categorical / identifier,94.14868031095318,6,94.14868031095318
+applicant_ethnicity_3,Categorical / identifier,99.9193135444629,5,99.9193135444629
+applicant_ethnicity_4,Categorical / identifier,99.99689667478704,2,99.99689667478704
+applicant_ethnicity_5,Categorical / identifier,100.0,0,100.0
+co_applicant_ethnicity_1,Categorical / identifier,0.006206650425931386,9,0.006206650425931386
+co_applicant_ethnicity_2,Categorical / identifier,97.76870917187766,6,97.76870917187766
+co_applicant_ethnicity_3,Categorical / identifier,99.96586342265738,5,99.96586342265738
+co_applicant_ethnicity_4,Categorical / identifier,100.0,0,100.0
+co_applicant_ethnicity_5,Categorical / identifier,100.0,0,100.0
+applicant_ethnicity_observed,Categorical / identifier,0.0,3,0.0
+co_applicant_ethnicity_observed,Categorical / identifier,0.0,4,0.0
+applicant_race_1,Categorical / identifier,0.013964963458345617,17,0.013964963458345617
+applicant_race_2,Categorical / identifier,95.28915232671807,16,95.28915232671807
+applicant_race_3,Categorical / identifier,99.63225596226356,15,99.63225596226356
+applicant_race_4,Categorical / identifier,99.94414014616662,12,99.94414014616662
+applicant_race_5,Categorical / identifier,99.9813800487222,7,99.9813800487222
+co_applicant_race_1,Categorical / identifier,0.004654987819448539,18,0.004654987819448539
+co_applicant_race_2,Categorical / identifier,98.15817648610486,15,98.15817648610486
+co_applicant_race_3,Categorical / identifier,99.88672862972675,12,99.88672862972675
+co_applicant_race_4,Categorical / identifier,99.99224168696759,5,99.99224168696759
+co_applicant_race_5,Categorical / identifier,99.99534501218055,2,99.99534501218055
+applicant_race_observed,Categorical / identifier,0.0,3,0.0
+co_applicant_race_observed,Categorical / identifier,0.0,4,0.0
+applicant_sex,Categorical / identifier,0.0,5,0.0
+co_applicant_sex,Categorical / identifier,0.0,6,0.0
+applicant_sex_observed,Categorical / identifier,0.0,3,0.0
+co_applicant_sex_observed,Categorical / identifier,0.0,4,0.0
+applicant_age,Categorical / identifier,0.0,8,0.0
+co_applicant_age,Categorical / identifier,0.0,9,0.0
+applicant_age_above_62,Categorical / identifier,0.0,3,12.956382764131765
+co_applicant_age_above_62,Categorical / identifier,0.0,3,64.80208543454312
+submission_of_application,Categorical / identifier,0.0,4,0.0
+initially_payable_to_institution,Categorical / identifier,0.0,4,0.0
+aus_1,Categorical / identifier,0.0,8,0.0
+aus_2,Categorical / identifier,94.92916660201406,4,94.92916660201406
+aus_3,Categorical / identifier,98.44833739351715,4,98.44833739351715
+aus_4,Categorical / identifier,99.45071143730507,3,99.45071143730507
+aus_5,Categorical / identifier,99.53760454326812,3,99.53760454326812
+denial_reason_1,Categorical / identifier,0.0,10,0.0
+denial_reason_2,Categorical / identifier,96.7430601889925,8,96.7430601889925
+denial_reason_3,Categorical / identifier,99.41036820953651,8,99.41036820953651
+denial_reason_4,Categorical / identifier,99.89448694275916,5,99.89448694275916
+tract_population,Quantitative,0.0,7442,0.0
+tract_minority_population_percent,Quantitative,0.0,9049,0.0
+ffiec_msa_md_median_family_income,Quantitative,0.0,329,0.0
+tract_to_msa_income_percentage,Quantitative,0.0,318,0.0
+tract_owner_occupied_units,Quantitative,0.0,2751,0.0
+tract_one_to_four_family_homes,Quantitative,0.0,3328,0.0
+tract_median_age_of_housing_units,Quantitative,0.0,76,0.0
+source_state,Categorical / identifier,0.0,51,0.0

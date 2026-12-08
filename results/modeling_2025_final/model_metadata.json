@@ -1,0 +1,67 @@
+{
+  "project": "Mortgage USA",
+  "reporting_year": 2025,
+  "sample_size": 200000,
+  "training_size": 140000,
+  "validation_size": 30000,
+  "test_size": 30000,
+  "sample_denial_rate": 0.22337,
+  "selected_model": "lightgbm",
+  "model_file": "lightgbm.joblib",
+  "classification_threshold": 0.35,
+  "selection_metric": "roc_auc",
+  "threshold_selection_metric": "f1",
+  "selected_features": [
+    "income",
+    "loan_amount",
+    "property_value",
+    "loan_to_value_ratio",
+    "loan_term",
+    "debt_to_income_ratio",
+    "loan_type",
+    "loan_purpose",
+    "occupancy_type",
+    "lien_status",
+    "construction_method"
+  ],
+  "numeric_features": [
+    "income",
+    "loan_amount",
+    "property_value",
+    "loan_to_value_ratio",
+    "loan_term"
+  ],
+  "categorical_features": [
+    "debt_to_income_ratio",
+    "loan_type",
+    "loan_purpose",
+    "occupancy_type",
+    "lien_status",
+    "construction_method"
+  ],
+  "audit_features": [
+    "derived_race",
+    "derived_ethnicity",
+    "derived_sex",
+    "applicant_age",
+    "source_state"
+  ],
+  "trained_models": [
+    "logistic_regression",
+    "random_forest",
+    "xgboost",
+    "lightgbm",
+    "xgboost_weighted",
+    "lightgbm_weighted"
+  ],
+  "target": "action_taken=3 among 1,2,3",
+  "random_seed": 42,
+  "python_version": "3.14.7",
+  "sklearn_version": "1.9.1",
+  "xgboost_version": "3.4.1",
+  "lightgbm_version": "4.7.0",
+  "joblib_version": "1.6.0",
+  "dashboard_evaluation_split": "validation",
+  "evaluation_note": "Model and threshold selected using validation data. Original test split reused for supplementary evaluation.",
+  "intended_use": "Educational and retrospective mortgage analysis only"
+}

@@ -8,3 +8,6 @@ plotly
 scipy
 statsmodels
 pytest
+requests
+psycopg[binary]
+python-dotenv

@@ -1,0 +1,8 @@
+{
+  "records": 13347083,
+  "eligible": 9295986,
+  "denied": 2081146,
+  "denial_rate_pct": 22.387576745489934,
+  "denied_with_valid_reason": 2048713,
+  "denied_without_valid_reason": 32433
+}

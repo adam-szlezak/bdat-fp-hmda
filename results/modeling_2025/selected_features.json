@@ -1,0 +1,20 @@
+{
+  "selected": [
+    "income",
+    "loan_amount",
+    "property_value",
+    "loan_to_value_ratio",
+    "loan_term",
+    "debt_to_income_ratio",
+    "loan_type",
+    "loan_purpose",
+    "occupancy_type",
+    "lien_status",
+    "construction_method"
+  ],
+  "best_model": "random_forest",
+  "seed": 42,
+  "sample_size": 200000,
+  "sklearn_version": "1.9.1",
+  "target": "action_taken=3 among 1,2,3"
+}

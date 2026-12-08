@@ -1,5 +1,7 @@
 # Secrets
 .env
+.env.*
+!.env.example
 
 # Full HMDA files are too big for git. Keep the folder, ignore the contents.
 data/raw/*

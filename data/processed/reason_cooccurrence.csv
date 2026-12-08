@@ -1,0 +1,10 @@
+,Debt-to-income ratio,Employment history,Credit history,Collateral,Insufficient cash,Unverifiable information,Credit application incomplete,Mortgage insurance denied,Other
+Debt-to-income ratio,764233,22377,154121,68685,45437,25125,8046,254,71289
+Employment history,22377,40971,5972,1652,1952,5501,559,30,3393
+Credit history,154121,5972,621450,35913,55754,12895,3929,196,54211
+Collateral,68685,1652,35913,361609,10447,8842,7419,88,25578
+Insufficient cash,45437,1952,55754,10447,134415,5330,1985,64,23640
+Unverifiable information,25125,5501,12895,8842,5330,128734,5183,40,10758
+Credit application incomplete,8046,559,3929,7419,1985,5183,268939,28,4542
+Mortgage insurance denied,254,30,196,88,64,40,28,829,153
+Other,71289,3393,54211,25578,23640,10758,4542,153,289249

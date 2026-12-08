@@ -1,0 +1,101 @@
+variable,role
+activity_year,Excluded: not established as appropriate predecision input
+lei,Excluded: not established as appropriate predecision input
+derived_msa_md,Excluded: not established as appropriate predecision input
+state_code,Excluded: not established as appropriate predecision input
+county_code,Excluded: not established as appropriate predecision input
+census_tract,Excluded: not established as appropriate predecision input
+conforming_loan_limit,Excluded: not established as appropriate predecision input
+derived_loan_product_type,Excluded: not established as appropriate predecision input
+derived_dwelling_category,Excluded: not established as appropriate predecision input
+derived_ethnicity,Audit only
+derived_race,Audit only
+derived_sex,Audit only
+action_taken,Target source
+purchaser_type,Excluded: not established as appropriate predecision input
+preapproval,Excluded: not established as appropriate predecision input
+loan_type,Candidate
+loan_purpose,Candidate
+lien_status,Candidate
+reverse_mortgage,Excluded: not established as appropriate predecision input
+open_end_line_of_credit,Excluded: not established as appropriate predecision input
+business_or_commercial_purpose,Excluded: not established as appropriate predecision input
+loan_amount,Candidate
+loan_to_value_ratio,Candidate
+interest_rate,Excluded: not established as appropriate predecision input
+rate_spread,Excluded: not established as appropriate predecision input
+hoepa_status,Excluded: not established as appropriate predecision input
+total_loan_costs,Excluded: not established as appropriate predecision input
+total_points_and_fees,Excluded: not established as appropriate predecision input
+origination_charges,Excluded: not established as appropriate predecision input
+discount_points,Excluded: not established as appropriate predecision input
+lender_credits,Excluded: not established as appropriate predecision input
+loan_term,Candidate
+prepayment_penalty_term,Excluded: not established as appropriate predecision input
+intro_rate_period,Excluded: not established as appropriate predecision input
+negative_amortization,Excluded: not established as appropriate predecision input
+interest_only_payment,Excluded: not established as appropriate predecision input
+balloon_payment,Excluded: not established as appropriate predecision input
+other_nonamortizing_features,Excluded: not established as appropriate predecision input
+property_value,Candidate
+construction_method,Candidate
+occupancy_type,Candidate
+manufactured_home_secured_property_type,Excluded: not established as appropriate predecision input
+manufactured_home_land_property_interest,Excluded: not established as appropriate predecision input
+total_units,Excluded: not established as appropriate predecision input
+multifamily_affordable_units,Excluded: not established as appropriate predecision input
+income,Candidate
+debt_to_income_ratio,Candidate
+applicant_credit_score_type,Excluded: not established as appropriate predecision input
+co_applicant_credit_score_type,Excluded: not established as appropriate predecision input
+applicant_ethnicity_1,Excluded: not established as appropriate predecision input
+applicant_ethnicity_2,Excluded: not established as appropriate predecision input
+applicant_ethnicity_3,Excluded: not established as appropriate predecision input
+applicant_ethnicity_4,Excluded: not established as appropriate predecision input
+applicant_ethnicity_5,Excluded: not established as appropriate predecision input
+co_applicant_ethnicity_1,Excluded: not established as appropriate predecision input
+co_applicant_ethnicity_2,Excluded: not established as appropriate predecision input
+co_applicant_ethnicity_3,Excluded: not established as appropriate predecision input
+co_applicant_ethnicity_4,Excluded: not established as appropriate predecision input
+co_applicant_ethnicity_5,Excluded: not established as appropriate predecision input
+applicant_ethnicity_observed,Excluded: not established as appropriate predecision input
+co_applicant_ethnicity_observed,Excluded: not established as appropriate predecision input
+applicant_race_1,Excluded: not established as appropriate predecision input
+applicant_race_2,Excluded: not established as appropriate predecision input
+applicant_race_3,Excluded: not established as appropriate predecision input
+applicant_race_4,Excluded: not established as appropriate predecision input
+applicant_race_5,Excluded: not established as appropriate predecision input
+co_applicant_race_1,Excluded: not established as appropriate predecision input
+co_applicant_race_2,Excluded: not established as appropriate predecision input
+co_applicant_race_3,Excluded: not established as appropriate predecision input
+co_applicant_race_4,Excluded: not established as appropriate predecision input
+co_applicant_race_5,Excluded: not established as appropriate predecision input
+applicant_race_observed,Excluded: not established as appropriate predecision input
+co_applicant_race_observed,Excluded: not established as appropriate predecision input
+applicant_sex,Excluded: not established as appropriate predecision input
+co_applicant_sex,Excluded: not established as appropriate predecision input
+applicant_sex_observed,Excluded: not established as appropriate predecision input
+co_applicant_sex_observed,Excluded: not established as appropriate predecision input
+applicant_age,Audit only
+co_applicant_age,Excluded: not established as appropriate predecision input
+applicant_age_above_62,Excluded: not established as appropriate predecision input
+co_applicant_age_above_62,Excluded: not established as appropriate predecision input
+submission_of_application,Excluded: not established as appropriate predecision input
+initially_payable_to_institution,Excluded: not established as appropriate predecision input
+aus_1,Excluded: not established as appropriate predecision input
+aus_2,Excluded: not established as appropriate predecision input
+aus_3,Excluded: not established as appropriate predecision input
+aus_4,Excluded: not established as appropriate predecision input
+aus_5,Excluded: not established as appropriate predecision input
+denial_reason_1,Excluded: not established as appropriate predecision input
+denial_reason_2,Excluded: not established as appropriate predecision input
+denial_reason_3,Excluded: not established as appropriate predecision input
+denial_reason_4,Excluded: not established as appropriate predecision input
+tract_population,Excluded: not established as appropriate predecision input
+tract_minority_population_percent,Excluded: not established as appropriate predecision input
+ffiec_msa_md_median_family_income,Excluded: not established as appropriate predecision input
+tract_to_msa_income_percentage,Excluded: not established as appropriate predecision input
+tract_owner_occupied_units,Excluded: not established as appropriate predecision input
+tract_one_to_four_family_homes,Excluded: not established as appropriate predecision input
+tract_median_age_of_housing_units,Excluded: not established as appropriate predecision input
+source_state,Audit only
