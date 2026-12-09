@@ -1,19 +1,86 @@
-name: CI
+name: CI/CD
 
+# CI: runs on every push and pull request (test, then build and smoke-test the image).
+# CD: on pushes to main only, publishes the image to GitHub Container Registry (ghcr.io).
 on:
   push:
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   test:
+    name: 1. Test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      # The cleaning tests only need these. Keeping CI light keeps it fast.
+          cache: pip
+
       - name: Install test dependencies
         run: pip install pandas numpy pytest
-      - name: Run tests
-        run: pytest
+
+      - name: Check all Python files compile
+        run: python -m compileall -q app src tests
+
+      - name: Run unit tests
+        run: pytest -v
+
+  build:
+    name: 2. Build and smoke-test image
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t hmda-app:ci .
+
+      - name: Start container
+        run: docker run -d --name hmda-app -p 8501:8501 hmda-app:ci
+
+      - name: Wait for Streamlit health check
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fs http://localhost:8501/_stcore/health; then
+              echo " - app is healthy"; exit 0
+            fi
+            sleep 2
+          done
+          echo "App did not become healthy"; docker logs hmda-app; exit 1
+
+      - name: Stop container
+        if: always()
+        run: docker rm -f hmda-app
+
+  publish:
+    name: 3. Publish image (main only)
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          tags: |
+            ghcr.io/${{ github.repository }}:latest
+            ghcr.io/${{ github.repository }}:${{ github.sha }}
